@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>CSS, JS & HTML Case Study Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>ATHITH</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm Athith, a front-end developer passionate about crafting engaging web experiences with CSS, JavaScript, and HTML. Explore my case studies below!
+    </p>
+  </section>
+
+  <section id="case-studies">
+    <h2>Case Studies</h2>
+    <div class="case-study">
+      <h3>Responsive Landing Page</h3>
+      <p>
+        Built a responsive landing page using modern CSS Flexbox and Grid, with interactive JavaScript features. <br>
+        <a href="#">View Project</a>
+      </p>
+    </div>
+    <div class="case-study">
+      <h3>Animated Gallery</h3>
+      <p>
+        Created an image gallery with CSS transitions and JavaScript filtering for dynamic content display. <br>
+        <a href="#">View Project</a>
+      </p>
+    </div>
+    <div class="case-study">
+      <h3>Form Validation</h3>
+      <p>
+        Developed a contact form with real-time validation using vanilla JS and styled with custom CSS. <br>
+        <a href="#">View Project</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <label>Name: <input type="text" name="name" required></label>
+      <label>Email: <input type="email" name="email" required></label>
+      <label>Message: <textarea name="message" required></textarea></label>
+      <button type="submit">Send</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 [Your Name]. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

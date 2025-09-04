@@ -1,0 +1,125 @@
+// JSS version of the elegant serif portfolio styles
+import { create } from 'jss';
+import preset from 'jss-preset-default';
+
+const styles = {
+  '@global': {
+    body: {
+      fontFamily: "'Playfair Display', serif",
+      background: '#f8f6f2',
+      color: '#2d2a32',
+      margin: 0,
+    },
+  },
+  portfolioHeader: {
+    background: '#fff',
+    boxShadow: '0 4px 24px rgba(44, 42, 50, 0.08)',
+    padding: '2rem 3rem 1rem 3rem',
+    textAlign: 'center',
+    borderBottom: '2px solid #e5dcc5',
+  },
+  portfolioTitle: {
+    fontSize: '2.7rem',
+    fontWeight: 700,
+    margin: '0 0 0.5rem 0',
+    letterSpacing: '1px',
+  },
+  portfolioNav: {
+    marginTop: '1rem',
+    '& a': {
+      fontSize: '1.1rem',
+      color: '#2d2a32',
+      textDecoration: 'none',
+      margin: '0 1rem',
+      fontWeight: 400,
+      transition: 'color 0.2s',
+      '&:hover': {
+        color: '#e5dcc5',
+      },
+    },
+  },
+  portfolioMain: {
+    maxWidth: '720px',
+    margin: '2rem auto',
+    padding: '0 1rem',
+  },
+  section: {
+    background: '#fff',
+    borderRadius: '12px',
+    boxShadow: '0 4px 24px rgba(44, 42, 50, 0.08)',
+    padding: '2rem',
+    marginBottom: '2rem',
+    '& h2': {
+      fontSize: '2rem',
+      fontWeight: 700,
+      marginTop: 0,
+    },
+  },
+  aboutSection: {},
+  projectsSection: {},
+  contactSection: {},
+  aboutParagraph: {
+    fontSize: '1.15rem',
+    lineHeight: 1.7,
+  },
+  projectCard: {
+    background: '#f8f6f2',
+    borderRadius: '12px',
+    boxShadow: '0 4px 24px rgba(44, 42, 50, 0.08)',
+    padding: '1.2rem 1.5rem',
+    marginBottom: '1.2rem',
+    '& h3': {
+      fontSize: '1.3rem',
+      fontWeight: 700,
+      margin: '0 0 0.4rem 0',
+      letterSpacing: '0.5px',
+    },
+    '& p': {
+      fontSize: '1rem',
+      margin: 0,
+    },
+  },
+  contactForm: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '1rem',
+    marginTop: '1rem',
+    '& input, & textarea': {
+      fontFamily: "'Playfair Display', serif",
+      fontSize: '1rem',
+      padding: '0.8rem',
+      border: '1px solid #e5dcc5',
+      borderRadius: '12px',
+      background: '#f8f6f2',
+      resize: 'none',
+    },
+    '& button': {
+      fontFamily: "'Playfair Display', serif",
+      background: '#e5dcc5',
+      color: '#2d2a32',
+      fontSize: '1.1rem',
+      padding: '0.8rem 0',
+      border: 'none',
+      borderRadius: '12px',
+      cursor: 'pointer',
+      fontWeight: 700,
+      transition: 'background 0.2s',
+      '&:hover': {
+        background: '#d9c7a2',
+      },
+    },
+  },
+  portfolioFooter: {
+    textAlign: 'center',
+    padding: '1.5rem 0',
+    fontSize: '1rem',
+    color: '#a69f94',
+    background: '#f8f6f2',
+    borderTop: '2px solid #e5dcc5',
+  },
+};
+
+const jss = create(preset());
+const { classes } = jss.createStyleSheet(styles).attach();
+
+export default classes;
